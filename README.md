@@ -19,7 +19,7 @@ In this work, we introduce **FaceBench**, a dataset featuring hierarchical multi
 <div align="center"><img src="./assets/example.png" width="100%" height="100%"></div>
 
 ## News
-* **[2026-12-10]** The dataset is released on [HuggingFace](https://huggingface.co/datasets/wxqlab/FaceBench)🤗.
+* **[2026-12-10]** The FaceBench dataset is released on [HuggingFace](https://huggingface.co/datasets/wxqlab/FaceBench)🤗.
 * **[2024-08-20]** The Face-LLaVA model is released on [HuggingFace](https://huggingface.co/wxqlab/face-llava-v1.5-13b)🤗.
 * **[2024-03-27]** The paper is released on [ArXiv](https://arxiv.org/pdf/2503.21457)🔥.
 
